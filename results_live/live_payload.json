@@ -1,17 +1,17 @@
 {
   "meta": {
-    "updated_at_bjt": "2026-12-01 04:14:43 BJT",
-    "snap_date": "2026-11-30",
-    "quote_time": "16:14:09",
+    "updated_at_bjt": "2026-12-02 12:28:14 BJT",
+    "snap_date": "2026-12-02",
+    "quote_time": "12:05:00",
     "last_confirmed_date": "2026-11-30",
-    "has_intraday": false,
-    "elapsed_sec": 27.74,
-    "active_stocks": 5221,
+    "has_intraday": true,
+    "elapsed_sec": 28.69,
+    "active_stocks": 5217,
     "ak_status": {
-      "margin_info.csv": "updated (2026-11-27)",
+      "margin_info.csv": "updated (2026-12-01)",
       "qvix_50etf.csv": "updated (2026-11-19)",
-      "below_net_asset.csv": "updated (2026-11-30)",
-      "ebs_hs300.csv": "updated (2026-11-30)"
+      "below_net_asset.csv": "updated (2026-12-01)",
+      "ebs_hs300.csv": "err(KeyError) -> kept (2026-11-30)"
     }
   },
   "eod": {
@@ -67,7 +67,59 @@
     "chinext_close": 2542.18,
     "chinext_ret_pct": 4.02
   },
-  "live": null,
+  "live": {
+    "date": "2026-12-02",
+    "mode_label": "盘中实时 · 2026-12-02 12:05:00 BJT",
+    "phase": "4_高潮期",
+    "acsi": 15.5,
+    "acsi_pos": 100.0,
+    "acsi_zone": "极度恐慌 (0-20)",
+    "acsi_action": "分批重仓逆向布局",
+    "acsi_tone": "green",
+    "health_mo": 53.3,
+    "stsi": 86.4,
+    "mo_pct": 4.93,
+    "s_mo": 89.7,
+    "s_seal": 14.6,
+    "s_anti_nuke": 89.9,
+    "s_mb10": 80.3,
+    "mb_raw_pct": 8.76,
+    "b_pct": 63.0,
+    "m_pct": 71.7,
+    "up_cnt": 3168,
+    "dn_cnt": 1864,
+    "tot_amt_yi": 10845.0,
+    "zt_count": 51,
+    "dt_count": 0,
+    "zb_count": 34,
+    "zb_rate_pct": 40.0,
+    "max_lb": 4,
+    "lb2_count": 20,
+    "prev_zt_cnt": 222,
+    "promo_rate_pct": 9.0,
+    "big_loss_pct": 3.6,
+    "prev_zt_ret_pct": 2.6,
+    "pos_pct": 0,
+    "w_core_pct": 100,
+    "timing_action": "0% 空仓防守 (货币基金)",
+    "timing_reason": "Health_MO 处于弱势区 (53.3)",
+    "timing_dist": "距右侧进场 (60) 差 6.7 分；距冰点抄底 (STSI≤20) 差 66.4 分",
+    "timing_tone": "amber",
+    "style_target": "创业板指 (核心龙头)",
+    "style_etf": "创业板ETF (159915)",
+    "style_dist": "s_MB10=80.3，距切回中证1000 (≤35) 还有 45.3 分",
+    "style_tone": "purple",
+    "dual_directive": "0% 空仓防守（风格偏向：创业板指 (核心龙头)）",
+    "relay_action": "高潮避坑 · 禁止追高",
+    "relay_reason": "STSI=86.4 ≥ 75（历史高潮追涨停5年亏-42.8%）",
+    "relay_tone": "red",
+    "hs300_close": 4071.91,
+    "hs300_ret_pct": -1.03,
+    "zz1000_close": 6267.27,
+    "zz1000_ret_pct": 0.04,
+    "chinext_close": 2483.49,
+    "chinext_ret_pct": -2.31
+  },
   "perf": {
     "years": 5.4,
     "main_total_pct": 152.1,
@@ -5642,6 +5694,25 @@
   },
   "recent": [
     {
+      "date": "2026-12-02",
+      "is_live": true,
+      "zz1000_ret": 0.04,
+      "chinext_ret": -2.31,
+      "acsi": 15.5,
+      "health_mo": 53.3,
+      "mo_pct": 4.93,
+      "s_mb10": 80.3,
+      "mb_raw": 8.8,
+      "stsi": 86.4,
+      "zt": 51,
+      "dt": 0,
+      "big_loss": 3.6,
+      "directive": "空仓防守",
+      "pos": 0,
+      "w_core": 100,
+      "relay": "高潮避坑"
+    },
+    {
       "date": "2026-11-30",
       "is_live": false,
       "zz1000_ret": 4.72,
@@ -6096,257 +6167,238 @@
       "pos": 0,
       "w_core": 0,
       "relay": "观望"
-    },
-    {
-      "date": "2026-10-27",
-      "is_live": false,
-      "zz1000_ret": -3.07,
-      "chinext_ret": -3.41,
-      "acsi": 5.4,
-      "health_mo": 30.6,
-      "mo_pct": -5.41,
-      "s_mb10": 20.5,
-      "mb_raw": 10.3,
-      "stsi": 51.2,
-      "zt": 40,
-      "dt": 26,
-      "big_loss": 35.8,
-      "directive": "空仓防守",
-      "pos": 0,
-      "w_core": 0,
-      "relay": "观望"
     }
   ],
   "boards": {
     "top_zt": [
       {
-        "code": "sz002872",
-        "name": "天圣制药",
-        "close": 9.45,
-        "lb": 5,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 3.04,
-        "ret_pct": 10.01
-      },
-      {
-        "code": "sh603030",
-        "name": "全筑股份",
-        "close": 3.48,
-        "lb": 5,
-        "yizi": true,
-        "lim": 0.1,
-        "amt_yi": 1.28,
-        "ret_pct": 10.13
-      },
-      {
-        "code": "sz002144",
-        "name": "宏达高科",
-        "close": 12.09,
+        "code": "sz002261",
+        "name": "拓维信息",
+        "close": 30.7,
         "lb": 4,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 5.73,
-        "ret_pct": 10.01
-      },
-      {
-        "code": "sz002197",
-        "name": "证通电子",
-        "close": 8.54,
-        "lb": 4,
-        "yizi": true,
-        "lim": 0.1,
-        "amt_yi": 0.31,
-        "ret_pct": 10.05
+        "amt_yi": 88.17,
+        "ret_pct": 10.0
       },
       {
         "code": "sz002565",
         "name": "顺灏股份",
-        "close": 10.2,
-        "lb": 3,
+        "close": 10.73,
+        "lb": 4,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 19.0,
-        "ret_pct": 10.03
-      },
-      {
-        "code": "sz002081",
-        "name": "金 螳 螂",
-        "close": 5.3,
-        "lb": 3,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 16.54,
-        "ret_pct": 9.96
-      },
-      {
-        "code": "sz002298",
-        "name": "中电鑫龙",
-        "close": 8.54,
-        "lb": 3,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 5.58,
+        "amt_yi": 6.0,
         "ret_pct": 10.05
-      },
-      {
-        "code": "sz002261",
-        "name": "拓维信息",
-        "close": 25.37,
-        "lb": 3,
-        "yizi": true,
-        "lim": 0.1,
-        "amt_yi": 2.91,
-        "ret_pct": 10.02
-      },
-      {
-        "code": "sh603051",
-        "name": "鹿山新材",
-        "close": 26.36,
-        "lb": 3,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 2.87,
-        "ret_pct": 10.02
-      },
-      {
-        "code": "sh603386",
-        "name": "骏亚科技",
-        "close": 17.57,
-        "lb": 3,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 2.16,
-        "ret_pct": 10.02
       },
       {
         "code": "sz000158",
         "name": "常山北明",
-        "close": 16.8,
-        "lb": 3,
+        "close": 20.33,
+        "lb": 4,
         "yizi": true,
         "lim": 0.1,
-        "amt_yi": 1.33,
+        "amt_yi": 5.36,
+        "ret_pct": 10.01
+      },
+      {
+        "code": "sh603051",
+        "name": "鹿山新材",
+        "close": 27.7,
+        "lb": 4,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 2.64,
+        "ret_pct": 10.01
+      },
+      {
+        "code": "sz002436",
+        "name": "兴森科技",
+        "close": 33.58,
+        "lb": 3,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 48.0,
+        "ret_pct": 9.99
+      },
+      {
+        "code": "sz002281",
+        "name": "光迅科技",
+        "close": 115.87,
+        "lb": 3,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 39.81,
+        "ret_pct": 10.0
+      },
+      {
+        "code": "sh600839",
+        "name": "四川长虹",
+        "close": 7.61,
+        "lb": 3,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 25.92,
+        "ret_pct": 9.97
+      },
+      {
+        "code": "sz000062",
+        "name": "深圳华强",
+        "close": 23.72,
+        "lb": 3,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 21.66,
         "ret_pct": 10.02
       },
       {
-        "code": "sh600520",
-        "name": "三佳科技",
-        "close": 24.28,
+        "code": "sz000034",
+        "name": "神州数码",
+        "close": 26.17,
+        "lb": 3,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 6.44,
+        "ret_pct": 10.0
+      },
+      {
+        "code": "sh688636",
+        "name": "智明达",
+        "close": 27.0,
+        "lb": 3,
+        "yizi": false,
+        "lim": 0.2,
+        "amt_yi": 6.38,
+        "ret_pct": 20.0
+      },
+      {
+        "code": "sh603496",
+        "name": "恒为科技",
+        "close": 22.46,
+        "lb": 3,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 4.72,
+        "ret_pct": 9.99
+      },
+      {
+        "code": "sz002642",
+        "name": "荣联科技",
+        "close": 11.45,
         "lb": 3,
         "yizi": true,
         "lim": 0.1,
-        "amt_yi": 0.66,
-        "ret_pct": 10.01
+        "amt_yi": 3.36,
+        "ret_pct": 9.99
       }
     ],
     "prev_zt_board": [
       {
-        "code": "sh603960",
-        "name": "克来机电",
-        "prev_lb": 6,
-        "ret_pct": 4.98,
-        "open_pct": 0.0,
-        "promoted": false,
-        "big_loss": false
-      },
-      {
-        "code": "sh603030",
-        "name": "全筑股份",
-        "prev_lb": 4,
-        "ret_pct": 10.13,
-        "open_pct": 10.13,
-        "promoted": true,
-        "big_loss": false
-      },
-      {
         "code": "sz002872",
         "name": "天圣制药",
-        "prev_lb": 4,
-        "ret_pct": 10.01,
-        "open_pct": 3.14,
-        "promoted": true,
-        "big_loss": false
-      },
-      {
-        "code": "sz002651",
-        "name": "利君股份",
-        "prev_lb": 4,
-        "ret_pct": 6.07,
-        "open_pct": -3.03,
+        "prev_lb": 5,
+        "ret_pct": -6.78,
+        "open_pct": -0.43,
         "promoted": false,
-        "big_loss": false
+        "big_loss": true
       },
       {
         "code": "sz002197",
         "name": "证通电子",
-        "prev_lb": 3,
-        "ret_pct": 10.05,
-        "open_pct": 10.05,
-        "promoted": true,
+        "prev_lb": 4,
+        "ret_pct": 8.63,
+        "open_pct": -0.43,
+        "promoted": false,
         "big_loss": false
       },
       {
         "code": "sz002144",
         "name": "宏达高科",
-        "prev_lb": 3,
-        "ret_pct": 10.01,
-        "open_pct": 2.82,
-        "promoted": true,
-        "big_loss": false
-      },
-      {
-        "code": "sh600280",
-        "name": "中央商场",
-        "prev_lb": 3,
-        "ret_pct": 2.05,
-        "open_pct": -4.99,
+        "prev_lb": 4,
+        "ret_pct": 1.38,
+        "open_pct": -3.95,
         "promoted": false,
-        "big_loss": false
-      },
-      {
-        "code": "sz300324",
-        "name": "旋极信息",
-        "prev_lb": 2,
-        "ret_pct": 10.74,
-        "open_pct": 2.48,
-        "promoted": false,
-        "big_loss": false
-      },
-      {
-        "code": "sz002298",
-        "name": "中电鑫龙",
-        "prev_lb": 2,
-        "ret_pct": 10.05,
-        "open_pct": 7.09,
-        "promoted": true,
         "big_loss": false
       },
       {
         "code": "sz002565",
         "name": "顺灏股份",
-        "prev_lb": 2,
-        "ret_pct": 10.03,
-        "open_pct": 2.59,
+        "prev_lb": 3,
+        "ret_pct": 10.05,
+        "open_pct": 3.79,
         "promoted": true,
         "big_loss": false
       },
       {
         "code": "sh603051",
         "name": "鹿山新材",
-        "prev_lb": 2,
-        "ret_pct": 10.02,
-        "open_pct": 10.02,
+        "prev_lb": 3,
+        "ret_pct": 10.01,
+        "open_pct": 5.56,
         "promoted": true,
+        "big_loss": false
+      },
+      {
+        "code": "sz000158",
+        "name": "常山北明",
+        "prev_lb": 3,
+        "ret_pct": 10.01,
+        "open_pct": 10.01,
+        "promoted": true,
+        "big_loss": false
+      },
+      {
+        "code": "sz002261",
+        "name": "拓维信息",
+        "prev_lb": 3,
+        "ret_pct": 10.0,
+        "open_pct": 5.7,
+        "promoted": true,
+        "big_loss": false
+      },
+      {
+        "code": "sh600520",
+        "name": "三佳科技",
+        "prev_lb": 3,
+        "ret_pct": 4.59,
+        "open_pct": 1.44,
+        "promoted": false,
+        "big_loss": false
+      },
+      {
+        "code": "sz000889",
+        "name": "中嘉博创",
+        "prev_lb": 3,
+        "ret_pct": 4.5,
+        "open_pct": 6.34,
+        "promoted": false,
+        "big_loss": false
+      },
+      {
+        "code": "sz002298",
+        "name": "中电鑫龙",
+        "prev_lb": 3,
+        "ret_pct": 3.92,
+        "open_pct": 3.8,
+        "promoted": false,
+        "big_loss": false
+      },
+      {
+        "code": "sh603373",
+        "name": "安邦护卫",
+        "prev_lb": 3,
+        "ret_pct": 3.3,
+        "open_pct": 10.01,
+        "promoted": false,
         "big_loss": false
       },
       {
         "code": "sh603386",
         "name": "骏亚科技",
-        "prev_lb": 2,
-        "ret_pct": 10.02,
-        "open_pct": 9.77,
-        "promoted": true,
+        "prev_lb": 3,
+        "ret_pct": 1.22,
+        "open_pct": -1.11,
+        "promoted": false,
         "big_loss": false
       }
     ]
