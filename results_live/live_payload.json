@@ -1,86 +1,86 @@
 {
   "meta": {
-    "updated_at_bjt": "2026-12-04 23:57:14 BJT",
-    "snap_date": "2026-12-04",
+    "updated_at_bjt": "2026-12-08 04:46:39 BJT",
+    "snap_date": "2026-12-07",
     "quote_time": "16:14:09",
-    "last_confirmed_date": "2026-12-04",
+    "last_confirmed_date": "2026-12-07",
     "has_intraday": false,
-    "elapsed_sec": 30.02,
-    "active_stocks": 5219,
+    "elapsed_sec": 26.42,
+    "active_stocks": 5220,
     "ak_status": {
-      "margin_info.csv": "timeout -> kept (2026-12-02)",
+      "margin_info.csv": "updated (2026-12-04)",
       "qvix_50etf.csv": "updated (2026-11-19)",
-      "below_net_asset.csv": "updated (2026-12-03)",
+      "below_net_asset.csv": "updated (2026-12-07)",
       "ebs_hs300.csv": "err(KeyError) -> kept (2026-11-30)"
     }
   },
   "eod": {
-    "date": "2026-12-04",
-    "mode_label": "收盘确认 · 2026-12-04",
+    "date": "2026-12-07",
+    "mode_label": "收盘确认 · 2026-12-07",
     "phase": "5_分歧退潮",
-    "acsi": 18.2,
+    "acsi": 20.8,
     "acsi_pos": 100.0,
-    "acsi_zone": "极度恐慌 (0-20)",
-    "acsi_action": "分批重仓逆向布局",
+    "acsi_zone": "偏恐慌 (20-30)",
+    "acsi_action": "触发逆向买点 · 满仓持有",
     "acsi_tone": "green",
-    "health_mo": 58.0,
-    "stsi": 44.3,
-    "mo_pct": 1.06,
-    "s_mo": 63.9,
-    "s_seal": 10.0,
-    "s_anti_nuke": 0.1,
-    "s_mb10": 57.6,
-    "mb_raw_pct": 12.32,
-    "b_pct": 8.6,
-    "m_pct": 20.9,
-    "up_cnt": 448,
-    "dn_cnt": 4750,
-    "tot_amt_yi": 20178.0,
-    "zt_count": 37,
-    "dt_count": 62,
-    "zb_count": 27,
-    "zb_rate_pct": 42.2,
-    "max_lb": 3,
+    "health_mo": 57.8,
+    "stsi": 22.4,
+    "mo_pct": -0.41,
+    "s_mo": 50.5,
+    "s_seal": 27.6,
+    "s_anti_nuke": 11.1,
+    "s_mb10": 47.7,
+    "mb_raw_pct": 5.94,
+    "b_pct": 30.1,
+    "m_pct": 36.1,
+    "up_cnt": 1534,
+    "dn_cnt": 3554,
+    "tot_amt_yi": 15557.0,
+    "zt_count": 51,
+    "dt_count": 45,
+    "zb_count": 28,
+    "zb_rate_pct": 35.4,
+    "max_lb": 4,
     "lb2_count": 10,
-    "prev_zt_cnt": 87,
-    "promo_rate_pct": 11.5,
-    "big_loss_pct": 63.2,
-    "prev_zt_ret_pct": -3.01,
+    "prev_zt_cnt": 37,
+    "promo_rate_pct": 27.0,
+    "big_loss_pct": 37.8,
+    "prev_zt_ret_pct": 1.66,
     "pos_pct": 0,
     "w_core_pct": 100,
     "timing_action": "0% 空仓防守 (货币基金)",
-    "timing_reason": "Health_MO 处于弱势区 (58.0)",
-    "timing_dist": "距右侧进场 (60) 差 2.0 分；距冰点抄底 (STSI≤20) 差 24.3 分",
+    "timing_reason": "Health_MO 处于弱势区 (57.8)",
+    "timing_dist": "距右侧进场 (60) 差 2.2 分；距冰点抄底 (STSI≤20) 差 2.4 分",
     "timing_tone": "amber",
     "style_target": "创业板指 (核心龙头)",
     "style_etf": "创业板ETF (159915)",
-    "style_dist": "s_MB10=57.6，距切回中证1000 (≤35) 还有 22.6 分",
+    "style_dist": "s_MB10=47.7，距切回中证1000 (≤35) 还有 12.7 分",
     "style_tone": "purple",
     "dual_directive": "0% 空仓防守（风格偏向：创业板指 (核心龙头)）",
-    "relay_action": "空仓观望 · 等待出清",
-    "relay_reason": "未满足：STSI=44.3>25，大面率=63.2%≥50%(防核按钮)，MO=+1.06%≥0",
-    "relay_tone": "amber",
-    "hs300_close": 4005.79,
-    "hs300_ret_pct": -1.33,
-    "zz1000_close": 6070.0,
-    "zz1000_ret_pct": -3.89,
-    "chinext_close": 2354.09,
-    "chinext_ret_pct": -4.48
+    "relay_action": "允许轻仓左侧试错",
+    "relay_reason": "STSI=22.4≤25 且 大面率=37.8%<50% 且 MO=-0.41%<0",
+    "relay_tone": "green",
+    "hs300_close": 3994.11,
+    "hs300_ret_pct": -0.29,
+    "zz1000_close": 5980.25,
+    "zz1000_ret_pct": -1.48,
+    "chinext_close": 2301.07,
+    "chinext_ret_pct": -2.25
   },
   "live": null,
   "perf": {
-    "years": 5.4,
+    "years": 5.41,
     "main_total_pct": 152.2,
-    "main_cagr_pct": 18.67,
+    "main_cagr_pct": 18.66,
     "main_mdd_pct": -23.2,
     "main_sharpe": 0.74,
-    "bench_total_pct": -19.8,
-    "bench_cagr_pct": -4.01,
+    "bench_total_pct": -21.3,
+    "bench_cagr_pct": -4.34,
     "bench_mdd_pct": -50.9,
     "acsi_years": 10.8,
-    "acsi_cagr_pct": 5.9,
+    "acsi_cagr_pct": 5.87,
     "acsi_mdd_pct": -28.2,
-    "hs300_cagr_pct": 2.95,
+    "hs300_cagr_pct": 2.92,
     "hs300_mdd_pct": -45.6
   },
   "st_series": {
@@ -294,7 +294,6 @@
       "2026-08-10",
       "2026-08-18",
       "2026-08-26",
-      "2026-09-02",
       "2026-09-03",
       "2026-09-04",
       "2026-09-07",
@@ -353,7 +352,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "eq_main": [
       0.986,
@@ -565,7 +565,6 @@
       2.936,
       3.029,
       2.841,
-      2.871,
       2.876,
       2.886,
       2.847,
@@ -623,6 +622,7 @@
       2.521,
       2.521,
       2.521,
+      2.522,
       2.522,
       2.522
     ],
@@ -836,7 +836,6 @@
       1.919,
       1.98,
       1.905,
-      1.925,
       1.928,
       1.935,
       1.908,
@@ -894,6 +893,7 @@
       1.647,
       1.647,
       1.647,
+      1.648,
       1.648,
       1.648
     ],
@@ -1107,7 +1107,6 @@
       1.108,
       1.15,
       1.076,
-      1.062,
       1.063,
       1.053,
       1.08,
@@ -1166,7 +1165,8 @@
       0.811,
       0.846,
       0.837,
-      0.802
+      0.802,
+      0.787
     ],
     "health_mo": [
       35.3,
@@ -1378,7 +1378,6 @@
       83.2,
       69.0,
       47.6,
-      69.1,
       56.2,
       44.0,
       48.3,
@@ -1437,7 +1436,8 @@
       41.4,
       45.9,
       54.8,
-      58.0
+      58.0,
+      57.8
     ],
     "stsi": [
       48.9,
@@ -1649,7 +1649,6 @@
       76.0,
       60.9,
       52.4,
-      58.3,
       42.8,
       15.7,
       39.1,
@@ -1708,7 +1707,8 @@
       64.0,
       91.9,
       76.7,
-      44.3
+      44.3,
+      22.4
     ],
     "mo_pct": [
       -1.3,
@@ -1920,7 +1920,6 @@
       10.3,
       3.9,
       2.2,
-      0.9,
       -0.8,
       -1.1,
       -0.1,
@@ -1979,7 +1978,8 @@
       -1.5,
       3.4,
       5.3,
-      1.1
+      1.1,
+      -0.4
     ],
     "s_mb10": [
       89.6,
@@ -2191,7 +2191,6 @@
       0.2,
       61.7,
       26.7,
-      5.7,
       15.8,
       8.8,
       11.6,
@@ -2250,7 +2249,8 @@
       83.3,
       82.3,
       65.4,
-      57.6
+      57.6,
+      47.7
     ],
     "mb_raw_pct": [
       -3.3,
@@ -2462,7 +2462,6 @@
       -23.5,
       6.4,
       2.5,
-      0.0,
       15.1,
       -7.2,
       9.2,
@@ -2521,7 +2520,8 @@
       -4.7,
       -0.7,
       -17.3,
-      12.3
+      12.3,
+      5.9
     ],
     "big_loss_pct": [
       8.8,
@@ -2733,7 +2733,6 @@
       12.7,
       22.1,
       7.7,
-      35.0,
       34.0,
       30.2,
       2.6,
@@ -2792,7 +2791,8 @@
       7.5,
       0.0,
       13.1,
-      63.2
+      63.2,
+      37.8
     ],
     "cy_zz_ratio": [
       1.0,
@@ -3004,7 +3004,6 @@
       0.956,
       0.975,
       0.946,
-      0.913,
       0.911,
       0.915,
       0.93,
@@ -3063,7 +3062,8 @@
       0.854,
       0.848,
       0.816,
-      0.811
+      0.811,
+      0.804
     ],
     "pos": [
       0.0,
@@ -3281,7 +3281,6 @@
       1.0,
       1.0,
       1.0,
-      1.0,
       0.0,
       0.0,
       0.0,
@@ -3327,6 +3326,7 @@
       1.0,
       1.0,
       1.0,
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -3594,7 +3594,7 @@
       0.0,
       0.0,
       0.0,
-      0.0,
+      1.0,
       1.0,
       1.0,
       1.0,
@@ -3817,7 +3817,6 @@
       7734.0,
       7946.0,
       7545.0,
-      7584.0,
       7600.0,
       7508.0,
       7639.0,
@@ -3876,7 +3875,8 @@
       5983.0,
       6265.0,
       6316.0,
-      6070.0
+      6070.0,
+      5980.0
     ],
     "chinext": [
       3352.0,
@@ -4088,7 +4088,6 @@
       3537.0,
       3706.0,
       3415.0,
-      3312.0,
       3313.0,
       3287.0,
       3399.0,
@@ -4147,7 +4146,8 @@
       2444.0,
       2542.0,
       2465.0,
-      2354.0
+      2354.0,
+      2301.0
     ]
   },
   "acsi_series": {
@@ -4368,7 +4368,6 @@
       "2026-09-03",
       "2026-09-21",
       "2026-10-15",
-      "2026-10-22",
       "2026-10-23",
       "2026-10-26",
       "2026-10-27",
@@ -4397,7 +4396,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "acsi": [
       25.9,
@@ -4616,7 +4616,6 @@
       34.6,
       20.6,
       10.5,
-      6.2,
       6.0,
       5.8,
       5.4,
@@ -4645,7 +4644,8 @@
       8.4,
       11.8,
       15.1,
-      18.2
+      18.0,
+      20.8
     ],
     "hs300": [
       2931.0,
@@ -4864,7 +4864,6 @@
       4553.0,
       4540.0,
       4166.0,
-      4036.0,
       4105.0,
       4104.0,
       4050.0,
@@ -4893,7 +4892,8 @@
       4063.0,
       4114.0,
       4060.0,
-      4006.0
+      4006.0,
+      3994.0
     ],
     "eq_acsi": [
       1.0,
@@ -5112,7 +5112,6 @@
       2.107,
       2.101,
       1.928,
-      1.868,
       1.9,
       1.899,
       1.874,
@@ -5141,7 +5140,8 @@
       1.88,
       1.904,
       1.879,
-      1.854
+      1.854,
+      1.848
     ],
     "eq_hs300": [
       1.0,
@@ -5360,7 +5360,6 @@
       1.553,
       1.549,
       1.422,
-      1.377,
       1.401,
       1.4,
       1.382,
@@ -5389,7 +5388,8 @@
       1.386,
       1.404,
       1.385,
-      1.367
+      1.367,
+      1.363
     ],
     "pos": [
       1.0,
@@ -5642,11 +5642,30 @@
   },
   "recent": [
     {
+      "date": "2026-12-07",
+      "is_live": false,
+      "zz1000_ret": -1.48,
+      "chinext_ret": -2.25,
+      "acsi": 20.8,
+      "health_mo": 57.8,
+      "mo_pct": -0.41,
+      "s_mb10": 47.7,
+      "mb_raw": 5.9,
+      "stsi": 22.4,
+      "zt": 51,
+      "dt": 45,
+      "big_loss": 37.8,
+      "directive": "空仓防守",
+      "pos": 0,
+      "w_core": 100,
+      "relay": "可试错"
+    },
+    {
       "date": "2026-12-04",
       "is_live": false,
       "zz1000_ret": -3.89,
       "chinext_ret": -4.48,
-      "acsi": 18.2,
+      "acsi": 18.0,
       "health_mo": 58.0,
       "mo_pct": 1.06,
       "s_mb10": 57.6,
@@ -6096,256 +6115,237 @@
       "pos": 100,
       "w_core": 0,
       "relay": "可试错"
-    },
-    {
-      "date": "2026-10-29",
-      "is_live": false,
-      "zz1000_ret": -3.03,
-      "chinext_ret": -4.45,
-      "acsi": 5.4,
-      "health_mo": 30.0,
-      "mo_pct": -4.43,
-      "s_mb10": 17.0,
-      "mb_raw": 9.7,
-      "stsi": 23.6,
-      "zt": 38,
-      "dt": 50,
-      "big_loss": 37.9,
-      "directive": "空仓防守",
-      "pos": 0,
-      "w_core": 0,
-      "relay": "可试错"
     }
   ],
   "boards": {
     "top_zt": [
       {
-        "code": "sh688489",
-        "name": "三未信安",
-        "close": 49.61,
-        "lb": 3,
-        "yizi": false,
-        "lim": 0.2,
-        "amt_yi": 12.97,
-        "ret_pct": 20.0
-      },
-      {
         "code": "sz002268",
         "name": "电科网安",
-        "close": 16.91,
-        "lb": 3,
-        "yizi": true,
+        "close": 18.6,
+        "lb": 4,
+        "yizi": false,
         "lim": 0.1,
-        "amt_yi": 2.7,
-        "ret_pct": 10.02
+        "amt_yi": 29.89,
+        "ret_pct": 9.99
       },
       {
         "code": "sh603232",
         "name": "格尔软件",
-        "close": 19.37,
-        "lb": 3,
+        "close": 21.31,
+        "lb": 4,
         "yizi": true,
         "lim": 0.1,
-        "amt_yi": 1.36,
-        "ret_pct": 9.99
+        "amt_yi": 1.13,
+        "ret_pct": 10.02
       },
       {
         "code": "sz000536",
         "name": "华映科技",
-        "close": 3.97,
-        "lb": 2,
+        "close": 4.37,
+        "lb": 3,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 18.59,
-        "ret_pct": 9.97
-      },
-      {
-        "code": "sz002226",
-        "name": "江南化工",
-        "close": 7.46,
-        "lb": 2,
-        "yizi": true,
-        "lim": 0.1,
-        "amt_yi": 14.23,
-        "ret_pct": 10.03
-      },
-      {
-        "code": "sh600198",
-        "name": "大唐电信",
-        "close": 8.01,
-        "lb": 2,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 7.17,
-        "ret_pct": 10.03
-      },
-      {
-        "code": "sh603169",
-        "name": "兰石重装",
-        "close": 5.7,
-        "lb": 2,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 4.54,
-        "ret_pct": 10.04
-      },
-      {
-        "code": "sz000545",
-        "name": "金浦钛业",
-        "close": 2.2,
-        "lb": 2,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 2.5,
-        "ret_pct": 10.0
+        "amt_yi": 14.17,
+        "ret_pct": 10.08
       },
       {
         "code": "sz000555",
         "name": "神州信息",
-        "close": 11.8,
-        "lb": 2,
-        "yizi": true,
+        "close": 12.98,
+        "lb": 3,
+        "yizi": false,
         "lim": 0.1,
-        "amt_yi": 2.08,
-        "ret_pct": 9.97
+        "amt_yi": 6.82,
+        "ret_pct": 10.0
       },
       {
         "code": "sz001255",
         "name": "博菲电气",
-        "close": 25.51,
+        "close": 28.06,
+        "lb": 3,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 3.0,
+        "ret_pct": 10.0
+      },
+      {
+        "code": "sh603919",
+        "name": "金徽酒",
+        "close": 18.92,
         "lb": 2,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 0.76,
+        "amt_yi": 6.27,
         "ret_pct": 10.0
       },
       {
-        "code": "sh600410",
-        "name": "华胜天成",
-        "close": 27.5,
-        "lb": 1,
+        "code": "sz000521",
+        "name": "长虹美菱",
+        "close": 5.52,
+        "lb": 2,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 114.93,
-        "ret_pct": 10.0
+        "amt_yi": 6.25,
+        "ret_pct": 9.96
       },
       {
-        "code": "sh600839",
-        "name": "四川长虹",
-        "close": 8.6,
-        "lb": 1,
+        "code": "sz002855",
+        "name": "捷荣技术",
+        "close": 13.11,
+        "lb": 2,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 62.15,
-        "ret_pct": 9.97
-      }
-    ],
-    "prev_zt_board": [
-      {
-        "code": "sz000158",
-        "name": "常山北明",
-        "prev_lb": 4,
-        "ret_pct": 8.18,
-        "open_pct": 4.29,
-        "promoted": false,
-        "big_loss": false
+        "amt_yi": 0.82,
+        "ret_pct": 9.98
       },
       {
-        "code": "sz002642",
-        "name": "荣联科技",
-        "prev_lb": 3,
-        "ret_pct": 9.29,
-        "open_pct": 1.59,
-        "promoted": false,
-        "big_loss": false
+        "code": "sh603038",
+        "name": "华立股份",
+        "close": 14.37,
+        "lb": 2,
+        "yizi": true,
+        "lim": 0.1,
+        "amt_yi": 0.54,
+        "ret_pct": 10.03
+      },
+      {
+        "code": "sh603838",
+        "name": "四通股份",
+        "close": 14.15,
+        "lb": 2,
+        "yizi": true,
+        "lim": 0.1,
+        "amt_yi": 0.05,
+        "ret_pct": 10.03
       },
       {
         "code": "sz000062",
         "name": "深圳华强",
+        "close": 29.34,
+        "lb": 1,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 43.55,
+        "ret_pct": 10.01
+      },
+      {
+        "code": "sz002173",
+        "name": "创新医疗",
+        "close": 17.25,
+        "lb": 1,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 14.9,
+        "ret_pct": 10.01
+      }
+    ],
+    "prev_zt_board": [
+      {
+        "code": "sh603232",
+        "name": "格尔软件",
         "prev_lb": 3,
-        "ret_pct": 2.22,
-        "open_pct": -1.0,
-        "promoted": false,
-        "big_loss": false
-      },
-      {
-        "code": "sz002046",
-        "name": "国机精工",
-        "prev_lb": 3,
-        "ret_pct": -9.99,
-        "open_pct": 0.0,
-        "promoted": false,
-        "big_loss": true
-      },
-      {
-        "code": "sz002971",
-        "name": "和远气体",
-        "prev_lb": 3,
-        "ret_pct": -10.01,
-        "open_pct": -4.02,
-        "promoted": false,
-        "big_loss": true
-      },
-      {
-        "code": "sh688489",
-        "name": "三未信安",
-        "prev_lb": 2,
-        "ret_pct": 20.0,
-        "open_pct": 13.69,
-        "promoted": true,
-        "big_loss": false
-      },
-      {
-        "code": "sz002268",
-        "name": "电科网安",
-        "prev_lb": 2,
         "ret_pct": 10.02,
         "open_pct": 10.02,
         "promoted": true,
         "big_loss": false
       },
       {
-        "code": "sh603232",
-        "name": "格尔软件",
-        "prev_lb": 2,
+        "code": "sz002268",
+        "name": "电科网安",
+        "prev_lb": 3,
         "ret_pct": 9.99,
-        "open_pct": 9.99,
+        "open_pct": 6.56,
         "promoted": true,
         "big_loss": false
       },
       {
-        "code": "sz003029",
-        "name": "吉大正元",
-        "prev_lb": 2,
-        "ret_pct": 6.78,
-        "open_pct": 10.0,
-        "promoted": false,
-        "big_loss": false
-      },
-      {
-        "code": "sz002037",
-        "name": "保利联合",
-        "prev_lb": 2,
-        "ret_pct": -1.94,
-        "open_pct": 6.8,
+        "code": "sh688489",
+        "name": "三未信安",
+        "prev_lb": 3,
+        "ret_pct": -5.06,
+        "open_pct": -3.23,
         "promoted": false,
         "big_loss": true
       },
       {
-        "code": "sh600560",
-        "name": "金自天正",
+        "code": "sz000536",
+        "name": "华映科技",
         "prev_lb": 2,
-        "ret_pct": -2.53,
-        "open_pct": 0.0,
+        "ret_pct": 10.08,
+        "open_pct": 10.08,
+        "promoted": true,
+        "big_loss": false
+      },
+      {
+        "code": "sz000555",
+        "name": "神州信息",
+        "prev_lb": 2,
+        "ret_pct": 10.0,
+        "open_pct": 9.92,
+        "promoted": true,
+        "big_loss": false
+      },
+      {
+        "code": "sz001255",
+        "name": "博菲电气",
+        "prev_lb": 2,
+        "ret_pct": 10.0,
+        "open_pct": 5.17,
+        "promoted": true,
+        "big_loss": false
+      },
+      {
+        "code": "sh600198",
+        "name": "大唐电信",
+        "prev_lb": 2,
+        "ret_pct": 4.12,
+        "open_pct": -1.0,
         "promoted": false,
         "big_loss": false
       },
       {
         "code": "sh603169",
         "name": "兰石重装",
+        "prev_lb": 2,
+        "ret_pct": -3.51,
+        "open_pct": -1.93,
+        "promoted": false,
+        "big_loss": true
+      },
+      {
+        "code": "sz000545",
+        "name": "金浦钛业",
+        "prev_lb": 2,
+        "ret_pct": -5.45,
+        "open_pct": -2.27,
+        "promoted": false,
+        "big_loss": true
+      },
+      {
+        "code": "sz002226",
+        "name": "江南化工",
+        "prev_lb": 2,
+        "ret_pct": -10.05,
+        "open_pct": -6.84,
+        "promoted": false,
+        "big_loss": true
+      },
+      {
+        "code": "sh688081",
+        "name": "兴图新科",
         "prev_lb": 1,
-        "ret_pct": 10.04,
-        "open_pct": 0.39,
+        "ret_pct": 13.08,
+        "open_pct": -1.35,
+        "promoted": false,
+        "big_loss": false
+      },
+      {
+        "code": "sh603038",
+        "name": "华立股份",
+        "prev_lb": 1,
+        "ret_pct": 10.03,
+        "open_pct": 10.03,
         "promoted": true,
         "big_loss": false
       }
