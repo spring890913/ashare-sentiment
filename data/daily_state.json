@@ -1,467 +1,980 @@
 {
-  "last_confirmed_date": "2026-12-07",
-  "updated_at": "2026-12-08 04:47:05 BJT",
-  "zt_count": 51,
-  "max_lb": 4,
+  "last_confirmed_date": "2026-12-08",
+  "updated_at": "2026-12-09 03:32:01 BJT",
+  "zt_count": 108,
+  "max_lb": 5,
   "zt_stocks": {
     "sz002268": {
       "name": "电科网安",
-      "close": 18.6,
-      "lb": 4,
+      "close": 20.46,
+      "lb": 5,
       "yizi": false,
       "lim": 0.1,
-      "amt_yi": 29.89,
-      "ret_pct": 9.99
-    },
-    "sh603232": {
-      "name": "格尔软件",
-      "close": 21.31,
-      "lb": 4,
-      "yizi": true,
-      "lim": 0.1,
-      "amt_yi": 1.13,
-      "ret_pct": 10.02
-    },
-    "sz000536": {
-      "name": "华映科技",
-      "close": 4.37,
-      "lb": 3,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 14.17,
-      "ret_pct": 10.08
-    },
-    "sz000555": {
-      "name": "神州信息",
-      "close": 12.98,
-      "lb": 3,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 6.82,
+      "amt_yi": 31.27,
       "ret_pct": 10.0
-    },
-    "sz001255": {
-      "name": "博菲电气",
-      "close": 28.06,
-      "lb": 3,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 3.0,
-      "ret_pct": 10.0
-    },
-    "sh603919": {
-      "name": "金徽酒",
-      "close": 18.92,
-      "lb": 2,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 6.27,
-      "ret_pct": 10.0
-    },
-    "sz000521": {
-      "name": "长虹美菱",
-      "close": 5.52,
-      "lb": 2,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 6.25,
-      "ret_pct": 9.96
-    },
-    "sz002855": {
-      "name": "捷荣技术",
-      "close": 13.11,
-      "lb": 2,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 0.82,
-      "ret_pct": 9.98
     },
     "sh603038": {
       "name": "华立股份",
-      "close": 14.37,
+      "close": 15.81,
+      "lb": 3,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 6.0,
+      "ret_pct": 10.02
+    },
+    "sz002855": {
+      "name": "捷荣技术",
+      "close": 14.42,
+      "lb": 3,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 4.97,
+      "ret_pct": 9.99
+    },
+    "sz000521": {
+      "name": "长虹美菱",
+      "close": 6.07,
+      "lb": 3,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 4.74,
+      "ret_pct": 9.96
+    },
+    "sh601579": {
+      "name": "会稽山",
+      "close": 24.22,
       "lb": 2,
-      "yizi": true,
-      "lim": 0.1,
-      "amt_yi": 0.54,
-      "ret_pct": 10.03
-    },
-    "sh603838": {
-      "name": "四通股份",
-      "close": 14.15,
-      "lb": 2,
-      "yizi": true,
-      "lim": 0.1,
-      "amt_yi": 0.05,
-      "ret_pct": 10.03
-    },
-    "sz000062": {
-      "name": "深圳华强",
-      "close": 29.34,
-      "lb": 1,
       "yizi": false,
       "lim": 0.1,
-      "amt_yi": 43.55,
-      "ret_pct": 10.01
-    },
-    "sz002173": {
-      "name": "创新医疗",
-      "close": 17.25,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 14.9,
-      "ret_pct": 10.01
-    },
-    "sz000786": {
-      "name": "北新建材",
-      "close": 16.24,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 8.64,
-      "ret_pct": 10.03
-    },
-    "sh600059": {
-      "name": "古越龙山",
-      "close": 8.64,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 6.85,
-      "ret_pct": 10.06
-    },
-    "sz002195": {
-      "name": "岩山科技",
-      "close": 5.7,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 6.48,
-      "ret_pct": 10.04
-    },
-    "sh603118": {
-      "name": "共进股份",
-      "close": 15.53,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 6.4,
+      "amt_yi": 12.14,
       "ret_pct": 9.99
     },
     "sh603112": {
       "name": "华翔股份",
-      "close": 17.44,
-      "lb": 1,
+      "close": 19.18,
+      "lb": 2,
       "yizi": false,
       "lim": 0.1,
-      "amt_yi": 5.92,
-      "ret_pct": 10.03
-    },
-    "sz002578": {
-      "name": "闽发铝业",
-      "close": 4.54,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 5.84,
-      "ret_pct": 9.93
-    },
-    "sh601778": {
-      "name": "晶科科技",
-      "close": 2.96,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 5.65,
-      "ret_pct": 10.04
-    },
-    "sz002568": {
-      "name": "百润股份",
-      "close": 18.92,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 5.34,
-      "ret_pct": 10.0
-    },
-    "sz002990": {
-      "name": "盛视科技",
-      "close": 36.66,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 4.96,
-      "ret_pct": 9.99
-    },
-    "sz002900": {
-      "name": "哈三联",
-      "close": 11.76,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 4.85,
-      "ret_pct": 10.01
-    },
-    "sz002172": {
-      "name": "澳洋健康",
-      "close": 4.81,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 4.72,
-      "ret_pct": 10.07
-    },
-    "sh603708": {
-      "name": "家家悦",
-      "close": 11.06,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 4.7,
-      "ret_pct": 10.05
-    },
-    "sh600280": {
-      "name": "中央商场",
-      "close": 3.18,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 4.4,
-      "ret_pct": 10.03
-    },
-    "sz301311": {
-      "name": "昆船智能",
-      "close": 20.2,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.2,
-      "amt_yi": 4.35,
-      "ret_pct": 20.02
-    },
-    "sz002076": {
-      "name": "星光股份",
-      "close": 2.34,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 4.31,
-      "ret_pct": 9.86
-    },
-    "sh601579": {
-      "name": "会稽山",
-      "close": 22.02,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 4.04,
-      "ret_pct": 9.99
-    },
-    "sz300741": {
-      "name": "华宝股份",
-      "close": 19.55,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.2,
-      "amt_yi": 3.18,
-      "ret_pct": 20.01
-    },
-    "sz000711": {
-      "name": "京蓝科技",
-      "close": 4.48,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 3.17,
-      "ret_pct": 10.07
-    },
-    "sz300050": {
-      "name": "世纪鼎利",
-      "close": 5.83,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.2,
-      "amt_yi": 3.06,
-      "ret_pct": 19.96
-    },
-    "sz003010": {
-      "name": "若羽臣",
-      "close": 29.32,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 2.87,
-      "ret_pct": 10.02
-    },
-    "sz002372": {
-      "name": "伟星新材",
-      "close": 8.65,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 2.72,
-      "ret_pct": 10.05
-    },
-    "sh603737": {
-      "name": "三棵树",
-      "close": 23.19,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 2.53,
-      "ret_pct": 10.01
-    },
-    "sz300946": {
-      "name": "恒而达",
-      "close": 38.87,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.2,
-      "amt_yi": 2.51,
-      "ret_pct": 20.01
-    },
-    "sh605338": {
-      "name": "巴比食品",
-      "close": 22.79,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 2.45,
-      "ret_pct": 9.99
+      "amt_yi": 7.23,
+      "ret_pct": 9.98
     },
     "sh603040": {
       "name": "新坐标",
-      "close": 39.82,
-      "lb": 1,
+      "close": 43.8,
+      "lb": 2,
       "yizi": false,
       "lim": 0.1,
-      "amt_yi": 2.04,
+      "amt_yi": 4.8,
+      "ret_pct": 9.99
+    },
+    "sh603080": {
+      "name": "新疆火炬",
+      "close": 23.88,
+      "lb": 2,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.65,
       "ret_pct": 10.0
+    },
+    "sz001306": {
+      "name": "夏厦精密",
+      "close": 63.07,
+      "lb": 2,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.16,
+      "ret_pct": 9.99
+    },
+    "sh600280": {
+      "name": "中央商场",
+      "close": 3.5,
+      "lb": 2,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.07,
+      "ret_pct": 10.06
+    },
+    "sh603273": {
+      "name": "天元智能",
+      "close": 14.53,
+      "lb": 2,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 0.88,
+      "ret_pct": 9.99
     },
     "sz000721": {
       "name": "西安饮食",
-      "close": 6.24,
+      "close": 6.86,
+      "lb": 2,
+      "yizi": true,
+      "lim": 0.1,
+      "amt_yi": 0.6,
+      "ret_pct": 9.94
+    },
+    "sz002868": {
+      "name": "绿康生化",
+      "close": 19.95,
+      "lb": 2,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 0.28,
+      "ret_pct": 9.98
+    },
+    "sh603893": {
+      "name": "瑞芯微",
+      "close": 243.06,
       "lb": 1,
       "yizi": false,
       "lim": 0.1,
-      "amt_yi": 1.96,
-      "ret_pct": 10.05
+      "amt_yi": 39.78,
+      "ret_pct": 10.0
     },
-    "sh600235": {
-      "name": "民丰特纸",
+    "sz002086": {
+      "name": "东方海洋",
+      "close": 5.84,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 29.94,
+      "ret_pct": 9.98
+    },
+    "sz002131": {
+      "name": "利欧股份",
+      "close": 4.64,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 20.88,
+      "ret_pct": 9.95
+    },
+    "sh600418": {
+      "name": "江淮汽车",
+      "close": 19.14,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 20.5,
+      "ret_pct": 10.0
+    },
+    "sz002164": {
+      "name": "宁波东力",
+      "close": 25.08,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 20.27,
+      "ret_pct": 10.0
+    },
+    "sz002708": {
+      "name": "光洋股份",
+      "close": 29.61,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 18.41,
+      "ret_pct": 9.99
+    },
+    "sh600664": {
+      "name": "哈药股份",
+      "close": 5.14,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 18.38,
+      "ret_pct": 10.06
+    },
+    "sh600879": {
+      "name": "航天电子",
+      "close": 12.19,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 15.56,
+      "ret_pct": 10.02
+    },
+    "sh603466": {
+      "name": "风语筑",
+      "close": 15.95,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 14.36,
+      "ret_pct": 10.0
+    },
+    "sz000547": {
+      "name": "航天发展",
+      "close": 11.33,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 13.16,
+      "ret_pct": 10.0
+    },
+    "sz000678": {
+      "name": "襄阳轴承",
+      "close": 17.47,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 12.62,
+      "ret_pct": 10.01
+    },
+    "sz000506": {
+      "name": "招金黄金",
+      "close": 14.64,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 12.2,
+      "ret_pct": 9.99
+    },
+    "sz002149": {
+      "name": "西部材料",
+      "close": 30.8,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 11.92,
+      "ret_pct": 10.0
+    },
+    "sz002272": {
+      "name": "川润股份",
+      "close": 14.33,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 10.76,
+      "ret_pct": 9.98
+    },
+    "sh603009": {
+      "name": "北特科技",
+      "close": 67.65,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 10.73,
+      "ret_pct": 10.0
+    },
+    "sz002897": {
+      "name": "意华股份",
+      "close": 52.59,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 10.07,
+      "ret_pct": 10.0
+    },
+    "sh600460": {
+      "name": "士兰微",
+      "close": 24.49,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 10.03,
+      "ret_pct": 10.02
+    },
+    "sh600467": {
+      "name": "好当家",
+      "close": 3.28,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 9.78,
+      "ret_pct": 10.07
+    },
+    "sh600360": {
+      "name": "华微电子",
+      "close": 9.58,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 9.29,
+      "ret_pct": 9.99
+    },
+    "sh688449": {
+      "name": "联芸科技",
+      "close": 42.0,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.2,
+      "amt_yi": 7.71,
+      "ret_pct": 20.0
+    },
+    "sz002456": {
+      "name": "欧菲光",
+      "close": 5.78,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 7.71,
+      "ret_pct": 10.1
+    },
+    "sz000525": {
+      "name": "红太阳",
       "close": 5.67,
       "lb": 1,
       "yizi": false,
       "lim": 0.1,
-      "amt_yi": 1.91,
+      "amt_yi": 7.61,
       "ret_pct": 10.1
     },
-    "sh600356": {
-      "name": "恒丰纸业",
-      "close": 10.58,
+    "sh603011": {
+      "name": "合锻智能",
+      "close": 18.34,
       "lb": 1,
       "yizi": false,
       "lim": 0.1,
-      "amt_yi": 1.39,
-      "ret_pct": 9.98
+      "amt_yi": 7.02,
+      "ret_pct": 10.02
     },
-    "sh603080": {
-      "name": "新疆火炬",
-      "close": 21.71,
+    "sh688787": {
+      "name": "海天瑞声",
+      "close": 111.52,
       "lb": 1,
       "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 1.3,
-      "ret_pct": 9.98
+      "lim": 0.2,
+      "amt_yi": 6.54,
+      "ret_pct": 20.0
     },
-    "sh600983": {
-      "name": "惠而浦",
-      "close": 9.14,
+    "sz001280": {
+      "name": "中国铀业",
+      "close": 51.27,
       "lb": 1,
       "yizi": false,
       "lim": 0.1,
-      "amt_yi": 1.25,
-      "ret_pct": 9.99
-    },
-    "sh603983": {
-      "name": "丸美生物",
-      "close": 30.72,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 1.18,
-      "ret_pct": 9.99
-    },
-    "sz002161": {
-      "name": "远 望 谷",
-      "close": 5.06,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 1.0,
+      "amt_yi": 6.43,
       "ret_pct": 10.0
     },
-    "sz002713": {
-      "name": "东易日盛",
-      "close": 7.99,
+    "sz002531": {
+      "name": "天顺风能",
+      "close": 5.6,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 5.78,
+      "ret_pct": 10.02
+    },
+    "sz001337": {
+      "name": "四川黄金",
+      "close": 37.37,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 5.56,
+      "ret_pct": 10.01
+    },
+    "sh600343": {
+      "name": "航天动力",
+      "close": 15.76,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 5.47,
+      "ret_pct": 9.98
+    },
+    "sh600505": {
+      "name": "西昌电力",
+      "close": 11.06,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 5.47,
+      "ret_pct": 10.05
+    },
+    "sz000889": {
+      "name": "中嘉博创",
+      "close": 4.09,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 5.04,
+      "ret_pct": 9.95
+    },
+    "sh603663": {
+      "name": "三祥新材",
+      "close": 29.59,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 4.62,
+      "ret_pct": 10.0
+    },
+    "sz000716": {
+      "name": "黑芝麻",
+      "close": 6.03,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 4.48,
+      "ret_pct": 10.04
+    },
+    "sz002735": {
+      "name": "王子新材",
+      "close": 10.15,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 4.45,
+      "ret_pct": 9.97
+    },
+    "sh600838": {
+      "name": "上海九百",
+      "close": 9.32,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 4.43,
+      "ret_pct": 10.04
+    },
+    "sh600162": {
+      "name": "香江控股",
+      "close": 3.56,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 4.4,
+      "ret_pct": 9.88
+    },
+    "sh605179": {
+      "name": "一鸣食品",
+      "close": 19.68,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 4.3,
+      "ret_pct": 10.01
+    },
+    "sh603169": {
+      "name": "兰石重装",
+      "close": 6.05,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 4.26,
+      "ret_pct": 10.0
+    },
+    "sz300695": {
+      "name": "兆丰股份",
+      "close": 68.46,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.2,
+      "amt_yi": 4.1,
+      "ret_pct": 20.0
+    },
+    "sh600391": {
+      "name": "航发科技",
+      "close": 34.69,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.93,
+      "ret_pct": 9.99
+    },
+    "sz002696": {
+      "name": "百洋股份",
+      "close": 6.91,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.63,
+      "ret_pct": 10.03
+    },
+    "sz002297": {
+      "name": "博云新材",
+      "close": 13.42,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.62,
+      "ret_pct": 10.0
+    },
+    "sz002208": {
+      "name": "合肥城建",
+      "close": 7.67,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.54,
+      "ret_pct": 10.04
+    },
+    "sh603990": {
+      "name": "麦迪科技",
+      "close": 19.84,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.46,
+      "ret_pct": 9.98
+    },
+    "sh603051": {
+      "name": "鹿山新材",
+      "close": 26.82,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.31,
+      "ret_pct": 10.01
+    },
+    "sz002338": {
+      "name": "奥普光电",
+      "close": 40.77,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.25,
+      "ret_pct": 10.01
+    },
+    "sz002069": {
+      "name": "獐子岛",
+      "close": 4.26,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.14,
+      "ret_pct": 10.08
+    },
+    "sz300809": {
+      "name": "华辰装备",
+      "close": 21.35,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.2,
+      "amt_yi": 3.09,
+      "ret_pct": 20.01
+    },
+    "sz002045": {
+      "name": "国光电器",
+      "close": 9.19,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.03,
+      "ret_pct": 10.06
+    },
+    "sh603360": {
+      "name": "百傲化学",
+      "close": 10.32,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 3.0,
+      "ret_pct": 10.02
+    },
+    "sh603270": {
+      "name": "金帝股份",
+      "close": 29.32,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.83,
+      "ret_pct": 10.02
+    },
+    "sz002955": {
+      "name": "鸿合科技",
+      "close": 30.55,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.82,
+      "ret_pct": 10.01
+    },
+    "sh688669": {
+      "name": "聚石化学",
+      "close": 35.18,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.2,
+      "amt_yi": 2.65,
+      "ret_pct": 19.99
+    },
+    "sz000788": {
+      "name": "北大医药",
+      "close": 5.69,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.64,
+      "ret_pct": 10.06
+    },
+    "sz002811": {
+      "name": "郑中设计",
+      "close": 13.38,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.63,
+      "ret_pct": 10.03
+    },
+    "sz002819": {
+      "name": "东方中科",
+      "close": 21.53,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.58,
+      "ret_pct": 10.02
+    },
+    "sz300696": {
+      "name": "爱乐达",
+      "close": 15.72,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.2,
+      "amt_yi": 2.56,
+      "ret_pct": 20.0
+    },
+    "sz002123": {
+      "name": "梦网科技",
+      "close": 7.61,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.52,
+      "ret_pct": 9.97
+    },
+    "sz002467": {
+      "name": "二六三",
+      "close": 4.61,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.48,
+      "ret_pct": 10.02
+    },
+    "sz301062": {
+      "name": "上海艾录",
+      "close": 7.03,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.2,
+      "amt_yi": 2.38,
+      "ret_pct": 19.97
+    },
+    "sz002843": {
+      "name": "泰嘉股份",
+      "close": 16.94,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.37,
+      "ret_pct": 10.0
+    },
+    "sh600835": {
+      "name": "上海机电",
+      "close": 16.84,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.34,
+      "ret_pct": 9.99
+    },
+    "sh603897": {
+      "name": "长城科技",
+      "close": 25.19,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.2,
+      "ret_pct": 10.0
+    },
+    "sz300991": {
+      "name": "创益通",
+      "close": 25.37,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.2,
+      "amt_yi": 2.09,
+      "ret_pct": 20.01
+    },
+    "sz000526": {
+      "name": "学大教育",
+      "close": 32.33,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.08,
+      "ret_pct": 10.0
+    },
+    "sh603068": {
+      "name": "博通集成",
+      "close": 32.52,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.04,
+      "ret_pct": 10.01
+    },
+    "sh603396": {
+      "name": "金辰股份",
+      "close": 26.13,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 2.0,
+      "ret_pct": 10.02
+    },
+    "sh600592": {
+      "name": "龙溪股份",
+      "close": 14.5,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.74,
+      "ret_pct": 10.02
+    },
+    "sz002331": {
+      "name": "皖通科技",
+      "close": 7.73,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.73,
+      "ret_pct": 9.96
+    },
+    "sh603803": {
+      "name": "瑞斯康达",
+      "close": 9.01,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.72,
+      "ret_pct": 10.01
+    },
+    "sh603001": {
+      "name": "奥康国际",
+      "close": 9.34,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.56,
+      "ret_pct": 10.01
+    },
+    "sz000017": {
+      "name": "深中华A",
+      "close": 5.69,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.52,
+      "ret_pct": 10.06
+    },
+    "sz301226": {
+      "name": "祥明智能",
+      "close": 30.8,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.2,
+      "amt_yi": 1.52,
+      "ret_pct": 19.98
+    },
+    "sz000573": {
+      "name": "粤宏远Ａ",
+      "close": 4.14,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.44,
+      "ret_pct": 10.11
+    },
+    "sz002997": {
+      "name": "瑞鹄模具",
+      "close": 23.09,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.44,
+      "ret_pct": 10.0
+    },
+    "sh600510": {
+      "name": "黑牡丹",
+      "close": 8.21,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.38,
+      "ret_pct": 10.05
+    },
+    "sh603036": {
+      "name": "如通股份",
+      "close": 15.07,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.38,
+      "ret_pct": 10.0
+    },
+    "sh603178": {
+      "name": "圣龙股份",
+      "close": 14.16,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.37,
+      "ret_pct": 10.02
+    },
+    "sh688613": {
+      "name": "奥精医疗",
+      "close": 6.98,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.2,
+      "amt_yi": 1.35,
+      "ret_pct": 19.93
+    },
+    "sh600990": {
+      "name": "四创电子",
+      "close": 15.94,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.32,
+      "ret_pct": 10.01
+    },
+    "sh600712": {
+      "name": "南宁百货",
+      "close": 4.54,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.26,
+      "ret_pct": 9.93
+    },
+    "sz002899": {
+      "name": "英派斯",
+      "close": 17.83,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.2,
+      "ret_pct": 9.99
+    },
+    "sh603978": {
+      "name": "深圳新星",
+      "close": 19.49,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.17,
+      "ret_pct": 9.99
+    },
+    "sh600255": {
+      "name": "鑫科材料",
+      "close": 2.84,
+      "lb": 1,
+      "yizi": true,
+      "lim": 0.1,
+      "amt_yi": 1.07,
+      "ret_pct": 10.08
+    },
+    "sz001282": {
+      "name": "三联锻造",
+      "close": 15.98,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.07,
+      "ret_pct": 9.98
+    },
+    "sz002849": {
+      "name": "威星智能",
+      "close": 14.36,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 1.05,
+      "ret_pct": 10.04
+    },
+    "sh600173": {
+      "name": "卧龙新能",
+      "close": 4.86,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 0.98,
+      "ret_pct": 9.95
+    },
+    "sh605122": {
+      "name": "四方新材",
+      "close": 11.44,
       "lb": 1,
       "yizi": false,
       "lim": 0.1,
       "amt_yi": 0.97,
-      "ret_pct": 10.06
-    },
-    "sz002868": {
-      "name": "绿康生化",
-      "close": 18.14,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 0.9,
-      "ret_pct": 10.01
-    },
-    "sz001306": {
-      "name": "夏厦精密",
-      "close": 57.34,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 0.89,
-      "ret_pct": 9.99
-    },
-    "sh603610": {
-      "name": "麒盛科技",
-      "close": 9.91,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 0.73,
-      "ret_pct": 9.99
-    },
-    "sz000890": {
-      "name": "法尔胜",
-      "close": 5.39,
-      "lb": 1,
-      "yizi": false,
-      "lim": 0.1,
-      "amt_yi": 0.63,
       "ret_pct": 10.0
     },
-    "sz003005": {
-      "name": "竞业达",
-      "close": 13.2,
+    "sz001223": {
+      "name": "欧克科技",
+      "close": 35.55,
       "lb": 1,
       "yizi": false,
       "lim": 0.1,
-      "amt_yi": 0.56,
+      "amt_yi": 0.81,
+      "ret_pct": 9.99
+    },
+    "sh600708": {
+      "name": "光明地产",
+      "close": 2.13,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 0.8,
+      "ret_pct": 9.79
+    },
+    "sz000668": {
+      "name": "荣丰控股",
+      "close": 13.31,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 0.54,
       "ret_pct": 10.0
     },
-    "sh603273": {
-      "name": "天元智能",
-      "close": 13.21,
+    "sh605388": {
+      "name": "均瑶健康",
+      "close": 5.65,
       "lb": 1,
       "yizi": false,
       "lim": 0.1,
-      "amt_yi": 0.24,
-      "ret_pct": 9.99
+      "amt_yi": 0.47,
+      "ret_pct": 9.92
+    },
+    "sh603316": {
+      "name": "诚邦股份",
+      "close": 10.3,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 0.41,
+      "ret_pct": 10.04
+    },
+    "sh603098": {
+      "name": "森特股份",
+      "close": 10.14,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 0.34,
+      "ret_pct": 9.98
+    },
+    "sz002786": {
+      "name": "银宝山新",
+      "close": 6.4,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 0.34,
+      "ret_pct": 9.97
+    },
+    "sz002692": {
+      "name": "远程股份",
+      "close": 3.69,
+      "lb": 1,
+      "yizi": false,
+      "lim": 0.1,
+      "amt_yi": 0.26,
+      "ret_pct": 10.15
     }
   }
 }
