@@ -1,86 +1,86 @@
 {
   "meta": {
-    "updated_at_bjt": "2026-12-10 06:26:51 BJT",
-    "snap_date": "2026-12-09",
+    "updated_at_bjt": "2026-12-11 08:10:08 BJT",
+    "snap_date": "2026-12-10",
     "quote_time": "16:14:09",
-    "last_confirmed_date": "2026-12-09",
+    "last_confirmed_date": "2026-12-10",
     "has_intraday": false,
-    "elapsed_sec": 24.38,
+    "elapsed_sec": 30.91,
     "active_stocks": 5220,
     "ak_status": {
-      "margin_info.csv": "updated (2026-12-08)",
+      "margin_info.csv": "timeout -> kept (2026-12-08)",
       "qvix_50etf.csv": "updated (2026-11-19)",
-      "below_net_asset.csv": "updated (2026-12-09)",
+      "below_net_asset.csv": "updated (2026-12-10)",
       "ebs_hs300.csv": "err(KeyError) -> kept (2026-11-30)"
     }
   },
   "eod": {
-    "date": "2026-12-09",
-    "mode_label": "收盘确认 · 2026-12-09",
+    "date": "2026-12-10",
+    "mode_label": "收盘确认 · 2026-12-10",
     "phase": "3_发酵主升",
-    "acsi": 21.6,
+    "acsi": 21.3,
     "acsi_pos": 100.0,
     "acsi_zone": "偏恐慌 (20-30)",
     "acsi_action": "触发逆向买点 · 满仓持有",
     "acsi_tone": "green",
-    "health_mo": 54.0,
-    "stsi": 57.7,
-    "mo_pct": 1.62,
-    "s_mo": 68.5,
-    "s_seal": 50.7,
-    "s_anti_nuke": 60.0,
-    "s_mb10": 46.9,
-    "mb_raw_pct": 16.42,
-    "b_pct": 19.4,
-    "m_pct": 35.8,
-    "up_cnt": 993,
-    "dn_cnt": 4138,
-    "tot_amt_yi": 14070.0,
-    "zt_count": 53,
-    "dt_count": 8,
-    "zb_count": 22,
-    "zb_rate_pct": 29.3,
-    "max_lb": 6,
-    "lb2_count": 15,
-    "prev_zt_cnt": 108,
-    "promo_rate_pct": 13.9,
-    "big_loss_pct": 17.6,
-    "prev_zt_ret_pct": 0.87,
+    "health_mo": 54.1,
+    "stsi": 71.5,
+    "mo_pct": 5.56,
+    "s_mo": 91.7,
+    "s_seal": 42.1,
+    "s_anti_nuke": 83.5,
+    "s_mb10": 30.9,
+    "mb_raw_pct": -9.58,
+    "b_pct": 85.4,
+    "m_pct": 75.8,
+    "up_cnt": 4360,
+    "dn_cnt": 747,
+    "tot_amt_yi": 16436.0,
+    "zt_count": 61,
+    "dt_count": 1,
+    "zb_count": 28,
+    "zb_rate_pct": 31.5,
+    "max_lb": 4,
+    "lb2_count": 13,
+    "prev_zt_cnt": 53,
+    "promo_rate_pct": 24.5,
+    "big_loss_pct": 7.5,
+    "prev_zt_ret_pct": 2.82,
     "pos_pct": 0,
     "w_core_pct": 0,
     "timing_action": "0% 空仓防守 (货币基金)",
-    "timing_reason": "Health_MO 处于弱势区 (54.0)",
-    "timing_dist": "距右侧进场 (60) 差 6.0 分；距冰点抄底 (STSI≤20) 差 37.7 分",
+    "timing_reason": "Health_MO 处于弱势区 (54.1)",
+    "timing_dist": "距右侧进场 (60) 差 5.9 分；距冰点抄底 (STSI≤20) 差 51.5 分",
     "timing_tone": "amber",
     "style_target": "中证1000 (小盘扩散)",
     "style_etf": "中证1000ETF (512100)",
-    "style_dist": "s_MB10=46.9，距切往创业板 (≥65) 还差 18.1 分",
+    "style_dist": "s_MB10=30.9，距切往创业板 (≥65) 还差 34.1 分",
     "style_tone": "cyan",
     "dual_directive": "0% 空仓防守（风格偏向：中证1000 (小盘扩散)）",
     "relay_action": "空仓观望 · 等待出清",
-    "relay_reason": "未满足：STSI=57.7>25，MO=+1.62%≥0",
+    "relay_reason": "未满足：STSI=71.5>25，MO=+5.56%≥0",
     "relay_tone": "amber",
-    "hs300_close": 3995.85,
-    "hs300_ret_pct": -0.45,
-    "zz1000_close": 6115.92,
-    "zz1000_ret_pct": -0.96,
-    "chinext_close": 2304.29,
-    "chinext_ret_pct": -1.35
+    "hs300_close": 4016.95,
+    "hs300_ret_pct": 0.53,
+    "zz1000_close": 6188.1,
+    "zz1000_ret_pct": 1.18,
+    "chinext_close": 2339.31,
+    "chinext_ret_pct": 1.52
   },
   "live": null,
   "perf": {
     "years": 5.42,
-    "main_total_pct": 152.2,
-    "main_cagr_pct": 18.63,
+    "main_total_pct": 152.3,
+    "main_cagr_pct": 18.62,
     "main_mdd_pct": -23.2,
     "main_sharpe": 0.74,
-    "bench_total_pct": -20.4,
-    "bench_cagr_pct": -4.12,
+    "bench_total_pct": -19.3,
+    "bench_cagr_pct": -3.88,
     "bench_mdd_pct": -50.9,
     "acsi_years": 10.8,
-    "acsi_cagr_pct": 5.87,
+    "acsi_cagr_pct": 5.92,
     "acsi_mdd_pct": -28.2,
-    "hs300_cagr_pct": 2.92,
+    "hs300_cagr_pct": 2.97,
     "hs300_mdd_pct": -45.6
   },
   "st_series": {
@@ -295,7 +295,6 @@
       "2026-08-18",
       "2026-08-26",
       "2026-09-03",
-      "2026-09-07",
       "2026-09-08",
       "2026-09-09",
       "2026-09-10",
@@ -354,7 +353,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "eq_main": [
       0.986,
@@ -567,7 +567,6 @@
       3.029,
       2.841,
       2.876,
-      2.847,
       2.884,
       2.894,
       2.869,
@@ -626,7 +625,8 @@
       2.522,
       2.522,
       2.522,
-      2.522
+      2.522,
+      2.523
     ],
     "eq_def": [
       0.989,
@@ -839,7 +839,6 @@
       1.98,
       1.905,
       1.928,
-      1.908,
       1.934,
       1.94,
       1.924,
@@ -894,6 +893,7 @@
       1.647,
       1.647,
       1.647,
+      1.648,
       1.648,
       1.648,
       1.648,
@@ -1111,7 +1111,6 @@
       1.15,
       1.076,
       1.063,
-      1.08,
       1.075,
       1.074,
       1.067,
@@ -1170,7 +1169,8 @@
       0.802,
       0.787,
       0.806,
-      0.796
+      0.796,
+      0.807
     ],
     "health_mo": [
       35.3,
@@ -1383,7 +1383,6 @@
       69.0,
       47.6,
       56.2,
-      48.3,
       44.0,
       42.7,
       41.1,
@@ -1442,7 +1441,8 @@
       58.0,
       57.8,
       59.9,
-      54.0
+      54.0,
+      54.1
     ],
     "stsi": [
       48.9,
@@ -1655,7 +1655,6 @@
       60.9,
       52.4,
       42.8,
-      39.1,
       62.0,
       74.1,
       46.0,
@@ -1714,7 +1713,8 @@
       44.3,
       22.4,
       40.8,
-      57.7
+      57.7,
+      71.5
     ],
     "mo_pct": [
       -1.3,
@@ -1927,7 +1927,6 @@
       3.9,
       2.2,
       -0.8,
-      -0.1,
       1.3,
       -0.5,
       -3.7,
@@ -1986,7 +1985,8 @@
       1.1,
       -0.4,
       4.7,
-      1.6
+      1.6,
+      5.6
     ],
     "s_mb10": [
       89.6,
@@ -2199,7 +2199,6 @@
       61.7,
       26.7,
       15.8,
-      11.6,
       16.0,
       24.6,
       22.7,
@@ -2258,7 +2257,8 @@
       57.6,
       47.7,
       32.8,
-      46.9
+      46.9,
+      30.9
     ],
     "mb_raw_pct": [
       -3.3,
@@ -2471,7 +2471,6 @@
       6.4,
       2.5,
       15.1,
-      9.2,
       -11.7,
       19.1,
       16.1,
@@ -2530,7 +2529,8 @@
       12.3,
       5.9,
       -9.5,
-      16.4
+      16.4,
+      -9.6
     ],
     "big_loss_pct": [
       8.8,
@@ -2743,7 +2743,6 @@
       22.1,
       7.7,
       34.0,
-      2.6,
       4.5,
       21.9,
       38.3,
@@ -2802,7 +2801,8 @@
       63.2,
       37.8,
       9.8,
-      17.6
+      17.6,
+      7.5
     ],
     "cy_zz_ratio": [
       1.0,
@@ -3015,7 +3015,6 @@
       0.975,
       0.946,
       0.911,
-      0.93,
       0.917,
       0.917,
       0.92,
@@ -3074,7 +3073,8 @@
       0.811,
       0.804,
       0.791,
-      0.788
+      0.788,
+      0.79
     ],
     "pos": [
       0.0,
@@ -3290,7 +3290,6 @@
       1.0,
       1.0,
       1.0,
-      1.0,
       0.0,
       0.0,
       0.0,
@@ -3336,6 +3335,7 @@
       1.0,
       1.0,
       1.0,
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -3604,19 +3604,19 @@
       0.0,
       0.0,
       0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
       0.0,
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      1.0,
       0.0,
       0.0
     ],
@@ -3831,7 +3831,6 @@
       7946.0,
       7545.0,
       7600.0,
-      7639.0,
       7660.0,
       7649.0,
       7588.0,
@@ -3890,7 +3889,8 @@
       6070.0,
       5980.0,
       6175.0,
-      6116.0
+      6116.0,
+      6188.0
     ],
     "chinext": [
       3352.0,
@@ -4103,7 +4103,6 @@
       3706.0,
       3415.0,
       3313.0,
-      3399.0,
       3360.0,
       3355.0,
       3338.0,
@@ -4162,7 +4161,8 @@
       2354.0,
       2301.0,
       2336.0,
-      2304.0
+      2304.0,
+      2339.0
     ]
   },
   "acsi_series": {
@@ -4383,7 +4383,6 @@
       "2026-09-03",
       "2026-09-21",
       "2026-10-15",
-      "2026-10-27",
       "2026-10-28",
       "2026-10-29",
       "2026-10-30",
@@ -4412,7 +4411,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "acsi": [
       25.9,
@@ -4631,7 +4631,6 @@
       34.6,
       20.6,
       10.5,
-      5.4,
       5.2,
       5.4,
       5.0,
@@ -4660,7 +4659,8 @@
       18.0,
       20.8,
       22.1,
-      21.6
+      21.6,
+      21.3
     ],
     "hs300": [
       2931.0,
@@ -4879,7 +4879,6 @@
       4553.0,
       4540.0,
       4166.0,
-      4050.0,
       4084.0,
       4042.0,
       3986.0,
@@ -4908,7 +4907,8 @@
       4006.0,
       3994.0,
       4014.0,
-      3996.0
+      3996.0,
+      4017.0
     ],
     "eq_acsi": [
       1.0,
@@ -5127,7 +5127,6 @@
       2.107,
       2.101,
       1.928,
-      1.874,
       1.89,
       1.87,
       1.844,
@@ -5156,7 +5155,8 @@
       1.854,
       1.848,
       1.857,
-      1.849
+      1.849,
+      1.859
     ],
     "eq_hs300": [
       1.0,
@@ -5375,7 +5375,6 @@
       1.553,
       1.549,
       1.422,
-      1.382,
       1.393,
       1.379,
       1.36,
@@ -5404,7 +5403,8 @@
       1.367,
       1.363,
       1.37,
-      1.363
+      1.363,
+      1.371
     ],
     "pos": [
       1.0,
@@ -5656,6 +5656,25 @@
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-10",
+      "is_live": false,
+      "zz1000_ret": 1.18,
+      "chinext_ret": 1.52,
+      "acsi": 21.3,
+      "health_mo": 54.1,
+      "mo_pct": 5.56,
+      "s_mb10": 30.9,
+      "mb_raw": -9.6,
+      "stsi": 71.5,
+      "zt": 61,
+      "dt": 1,
+      "big_loss": 7.5,
+      "directive": "空仓防守",
+      "pos": 0,
+      "w_core": 0,
+      "relay": "观望"
+    },
     {
       "date": "2026-12-09",
       "is_live": false,
@@ -6111,147 +6130,128 @@
       "pos": 0,
       "w_core": 0,
       "relay": "观望"
-    },
-    {
-      "date": "2026-11-03",
-      "is_live": false,
-      "zz1000_ret": -1.71,
-      "chinext_ret": -2.73,
-      "acsi": 5.3,
-      "health_mo": 31.1,
-      "mo_pct": -1.79,
-      "s_mb10": 16.1,
-      "mb_raw": -2.8,
-      "stsi": 40.7,
-      "zt": 47,
-      "dt": 21,
-      "big_loss": 16.4,
-      "directive": "空仓防守",
-      "pos": 0,
-      "w_core": 0,
-      "relay": "观望"
     }
   ],
   "boards": {
     "top_zt": [
       {
-        "code": "sz002268",
-        "name": "电科网安",
-        "close": 22.51,
-        "lb": 6,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 40.93,
-        "ret_pct": 10.02
-      },
-      {
-        "code": "sz000521",
-        "name": "长虹美菱",
-        "close": 6.68,
+        "code": "sh601579",
+        "name": "会稽山",
+        "close": 29.3,
         "lb": 4,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 20.31,
-        "ret_pct": 10.05
-      },
-      {
-        "code": "sh601579",
-        "name": "会稽山",
-        "close": 26.64,
-        "lb": 3,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 24.1,
-        "ret_pct": 9.99
-      },
-      {
-        "code": "sh603040",
-        "name": "新坐标",
-        "close": 48.18,
-        "lb": 3,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 5.22,
-        "ret_pct": 10.0
+        "amt_yi": 23.04,
+        "ret_pct": 9.98
       },
       {
         "code": "sz000721",
         "name": "西安饮食",
-        "close": 7.55,
-        "lb": 3,
-        "yizi": true,
-        "lim": 0.1,
-        "amt_yi": 0.93,
-        "ret_pct": 10.06
-      },
-      {
-        "code": "sz002164",
-        "name": "宁波东力",
-        "close": 27.59,
-        "lb": 2,
+        "close": 8.31,
+        "lb": 4,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 22.89,
-        "ret_pct": 10.01
-      },
-      {
-        "code": "sz002456",
-        "name": "欧菲光",
-        "close": 6.36,
-        "lb": 2,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 22.58,
-        "ret_pct": 10.03
-      },
-      {
-        "code": "sh600467",
-        "name": "好当家",
-        "close": 3.61,
-        "lb": 2,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 17.36,
-        "ret_pct": 10.06
+        "amt_yi": 5.51,
+        "ret_pct": 10.07
       },
       {
         "code": "sz002467",
         "name": "二六三",
-        "close": 5.07,
-        "lb": 2,
+        "close": 5.58,
+        "lb": 3,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 8.95,
-        "ret_pct": 9.98
-      },
-      {
-        "code": "sh600255",
-        "name": "鑫科材料",
-        "close": 3.12,
-        "lb": 2,
-        "yizi": false,
-        "lim": 0.1,
-        "amt_yi": 8.27,
-        "ret_pct": 9.86
+        "amt_yi": 12.1,
+        "ret_pct": 10.06
       },
       {
         "code": "sh603360",
         "name": "百傲化学",
-        "close": 11.35,
+        "close": 12.49,
+        "lb": 3,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 10.17,
+        "ret_pct": 10.04
+      },
+      {
+        "code": "sh603316",
+        "name": "诚邦股份",
+        "close": 12.46,
+        "lb": 3,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 5.23,
+        "ret_pct": 9.97
+      },
+      {
+        "code": "sz002786",
+        "name": "银宝山新",
+        "close": 7.74,
+        "lb": 3,
+        "yizi": true,
+        "lim": 0.1,
+        "amt_yi": 0.38,
+        "ret_pct": 9.94
+      },
+      {
+        "code": "sz002017",
+        "name": "东信和平",
+        "close": 15.8,
         "lb": 2,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 4.63,
+        "amt_yi": 6.36,
+        "ret_pct": 10.03
+      },
+      {
+        "code": "sz000888",
+        "name": "峨眉山Ａ",
+        "close": 13.11,
+        "lb": 2,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 6.2,
         "ret_pct": 9.98
       },
       {
-        "code": "sz002338",
-        "name": "奥普光电",
-        "close": 44.85,
+        "code": "sh603203",
+        "name": "快克智能",
+        "close": 41.36,
         "lb": 2,
         "yizi": false,
         "lim": 0.1,
-        "amt_yi": 4.03,
+        "amt_yi": 4.01,
+        "ret_pct": 10.0
+      },
+      {
+        "code": "sh600749",
+        "name": "西藏旅游",
+        "close": 12.91,
+        "lb": 2,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 3.07,
+        "ret_pct": 9.97
+      },
+      {
+        "code": "sh603357",
+        "name": "设计总院",
+        "close": 5.9,
+        "lb": 2,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 2.47,
+        "ret_pct": 10.07
+      },
+      {
+        "code": "sh605366",
+        "name": "宏柏新材",
+        "close": 7.69,
+        "lb": 2,
+        "yizi": false,
+        "lim": 0.1,
+        "amt_yi": 0.89,
         "ret_pct": 10.01
       }
     ],
@@ -6259,108 +6259,108 @@
       {
         "code": "sz002268",
         "name": "电科网安",
-        "prev_lb": 5,
-        "ret_pct": 10.02,
-        "open_pct": 4.79,
-        "promoted": true,
+        "prev_lb": 6,
+        "ret_pct": 3.95,
+        "open_pct": -0.13,
+        "promoted": false,
         "big_loss": false
       },
       {
         "code": "sz000521",
         "name": "长虹美菱",
-        "prev_lb": 3,
-        "ret_pct": 10.05,
-        "open_pct": 10.05,
-        "promoted": true,
+        "prev_lb": 4,
+        "ret_pct": -4.79,
+        "open_pct": -5.39,
+        "promoted": false,
         "big_loss": false
-      },
-      {
-        "code": "sz002855",
-        "name": "捷荣技术",
-        "prev_lb": 3,
-        "ret_pct": -1.94,
-        "open_pct": -2.43,
-        "promoted": false,
-        "big_loss": true
-      },
-      {
-        "code": "sh603038",
-        "name": "华立股份",
-        "prev_lb": 3,
-        "ret_pct": -3.67,
-        "open_pct": -1.33,
-        "promoted": false,
-        "big_loss": true
       },
       {
         "code": "sz000721",
         "name": "西安饮食",
-        "prev_lb": 2,
-        "ret_pct": 10.06,
-        "open_pct": 10.06,
-        "promoted": true,
-        "big_loss": false
-      },
-      {
-        "code": "sh603040",
-        "name": "新坐标",
-        "prev_lb": 2,
-        "ret_pct": 10.0,
-        "open_pct": 0.46,
+        "prev_lb": 3,
+        "ret_pct": 10.07,
+        "open_pct": 9.93,
         "promoted": true,
         "big_loss": false
       },
       {
         "code": "sh601579",
         "name": "会稽山",
-        "prev_lb": 2,
-        "ret_pct": 9.99,
-        "open_pct": 2.77,
+        "prev_lb": 3,
+        "ret_pct": 9.98,
+        "open_pct": -5.71,
         "promoted": true,
         "big_loss": false
       },
       {
-        "code": "sz002868",
-        "name": "绿康生化",
-        "prev_lb": 2,
-        "ret_pct": 7.82,
-        "open_pct": 4.21,
+        "code": "sh603040",
+        "name": "新坐标",
+        "prev_lb": 3,
+        "ret_pct": -2.16,
+        "open_pct": 0.66,
         "promoted": false,
         "big_loss": false
       },
       {
-        "code": "sz001306",
-        "name": "夏厦精密",
+        "code": "sz002467",
+        "name": "二六三",
         "prev_lb": 2,
-        "ret_pct": 4.77,
-        "open_pct": -0.68,
+        "ret_pct": 10.06,
+        "open_pct": 2.56,
+        "promoted": true,
+        "big_loss": false
+      },
+      {
+        "code": "sh603360",
+        "name": "百傲化学",
+        "prev_lb": 2,
+        "ret_pct": 10.04,
+        "open_pct": 5.02,
+        "promoted": true,
+        "big_loss": false
+      },
+      {
+        "code": "sh603316",
+        "name": "诚邦股份",
+        "prev_lb": 2,
+        "ret_pct": 9.97,
+        "open_pct": 7.68,
+        "promoted": true,
+        "big_loss": false
+      },
+      {
+        "code": "sz002786",
+        "name": "银宝山新",
+        "prev_lb": 2,
+        "ret_pct": 9.94,
+        "open_pct": 9.94,
+        "promoted": true,
+        "big_loss": false
+      },
+      {
+        "code": "sz002456",
+        "name": "欧菲光",
+        "prev_lb": 2,
+        "ret_pct": 1.26,
+        "open_pct": 1.42,
         "promoted": false,
         "big_loss": false
       },
       {
-        "code": "sh603112",
-        "name": "华翔股份",
+        "code": "sz002164",
+        "name": "宁波东力",
         "prev_lb": 2,
-        "ret_pct": 3.86,
-        "open_pct": 4.28,
+        "ret_pct": -2.72,
+        "open_pct": 3.55,
         "promoted": false,
         "big_loss": false
       },
       {
-        "code": "sh603273",
-        "name": "天元智能",
+        "code": "sh600173",
+        "name": "卧龙新能",
         "prev_lb": 2,
-        "ret_pct": 1.65,
-        "open_pct": 3.23,
-        "promoted": false,
-        "big_loss": false
-      },
-      {
-        "code": "sh603080",
-        "name": "新疆火炬",
-        "prev_lb": 2,
-        "ret_pct": -1.09,
-        "open_pct": 6.45,
+        "ret_pct": -3.36,
+        "open_pct": 1.12,
         "promoted": false,
         "big_loss": false
       }
